@@ -2259,6 +2259,8 @@ mymain(void)
     DO_TEST_CAPS_LATEST("hostdev-pci-display-ramfb");
     DO_TEST_CAPS_LATEST("hostdev-vfio");
     DO_TEST_CAPS_LATEST("hostdev-vfio-multidomain");
+    DO_TEST_CAPS_ARCH_LATEST_FULL("hostdev-vfio-ats", "x86_64",
+                                  ARG_QEMU_CAPS, QEMU_CAPS_VFIO_PCI_ATS, QEMU_CAPS_LAST);
     DO_TEST_CAPS_LATEST("hostdev-mdev-precreated");
     DO_TEST_CAPS_LATEST_PARSE_ERROR("hostdev-mdev-src-address-invalid");
     DO_TEST_CAPS_LATEST_PARSE_ERROR("hostdev-mdev-invalid-target-address");
