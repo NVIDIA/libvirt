@@ -769,6 +769,7 @@ VIR_ENUM_IMPL(virQEMUCaps,
               "blockdev-mirror.target-is-zero", /* QEMU_CAPS_BLOCKDEV_MIRROR_TARGET_IS_ZERO */
               "acpi-egm-memory", /* QEMU_CAPS_DEVICE_ACPI_EGM_MEMORY */
               "rme-guest", /* QEMU_CAPS_CCA_GUEST */
+              "vfio-pci.ats", /* QEMU_CAPS_VFIO_PCI_ATS */
     );
 
 
@@ -1548,6 +1549,7 @@ static struct virQEMUCapsDevicePropsFlags virQEMUCapsDevicePropsVirtioSCSI[] = {
 };
 
 static struct virQEMUCapsDevicePropsFlags virQEMUCapsDevicePropsVfioPCI[] = {
+    { "ats", QEMU_CAPS_VFIO_PCI_ATS, NULL },
 };
 
 static struct virQEMUCapsDevicePropsFlags virQEMUCapsDevicePropsSCSIDisk[] = {
